@@ -1,0 +1,1 @@
+[Download](https://github.com/its-ahsanhabib/DiffStation/releases/latest) · [Report a problem](https://github.com/its-ahsanhabib/DiffStation/issues/new) · [Discussions](https://github.com/its-ahsanhabib/DiffStation/discussions) · DiffStation is free software under the GPL-3.0-or-later
