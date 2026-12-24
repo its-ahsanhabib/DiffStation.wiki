@@ -22,7 +22,7 @@ Some graphics drivers have trouble with GPU drawing. Turn off **Settings → App
 
 ## A KiCad file shows as text, or isn't drawn
 
-DiffStation draws KiCad 6 files and later by itself; KiCad doesn't need to be installed. A KiCad 5 file (`.sch`, or a `.kicad_pcb` saved by KiCad 5) can't be drawn: open it in a newer KiCad and save it to update it. If a newer file is drawn with something missing, [open an issue](https://github.com/DiffStation/DiffStation/issues/new) with the file, if you can share it.
+DiffStation draws KiCad files from KiCad 4 on by itself; KiCad doesn't need to be installed. An old schematic (`.sch`) doesn't hold its symbols' drawings: DiffStation reads them from the project's cache library (`<project>-cache.lib`) in the same folder and commit, and draws a symbol it can't find as a box. If the cache isn't in the repository, commit it, or open the project in a newer KiCad and save it. If a newer file is drawn with something missing, [open an issue](https://github.com/DiffStation/DiffStation/issues/new) with the file, if you can share it.
 
 ## A file says "Stored with Git LFS"
 

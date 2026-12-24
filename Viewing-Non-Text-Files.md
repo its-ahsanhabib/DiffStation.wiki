@@ -32,7 +32,7 @@ Nothing in a diagram can run or load anything. Shapes from draw.io's extra libra
 
 ## KiCad schematics and boards
 
-`.kicad_sch` and `.kicad_pcb` are drawn by DiffStation itself, with the reader and painters of [KiCanvas](https://github.com/theacodes/kicanvas), so **KiCad doesn't need to be installed**. Files from KiCad 6 and later are drawn; older KiCad files (`.sch`, `.kicad_pcb` from KiCad 5) show as text.
+`.kicad_sch`, `.kicad_pcb` and KiCad 4–5 `.sch` files are drawn by DiffStation itself, with the reader and painters of [KiCanvas](https://github.com/theacodes/kicanvas), so **KiCad doesn't need to be installed**. An old `.sch` gets its symbols from the project's cache library (`<project>-cache.lib`) in the same commit; `.sch` files from other tools stay text.
 
 Boards show one picture per layer. Switch layers on and off, and see which layers changed (**Changed** shows only those). A schematic is drawn from that one file, so a sub-sheet of a hierarchy may show references as `R?`.
 
@@ -56,6 +56,8 @@ Pro keeps poured copper outside the board's file, so a pour is drawn as a dashed
 
 DiffStation draws Altium schematic sheets (`.SchDoc`) and boards (`.PcbDoc`) itself, so Altium Designer isn't needed. Both ASCII and binary files work. They are read with [altiumts](https://github.com/tscircuit/altiumts), an open-source (MIT) library.
 
+Circuit Studio boards (`.CSPcbDoc`) are drawn too, the same way. Circuit Studio keeps its schematics as ordinary `.SchDoc` files.
+
 You get the same comparison as for EasyEDA files:
 
 - **Side by side**, **Swipe** and **Overlay** (red: only before, green: only after);
@@ -65,6 +67,7 @@ You get the same comparison as for EasyEDA files:
 Good to know:
 
 - altiumts is young, so an unusual board can come out with something missing. The text diff of an ASCII file is still one click away.
+- A big board takes a few seconds per version to draw (about 4–5 seconds for a 9 MB four-layer board).
 - The frame is the board outline stored in the file. Some boards store an outline much larger than the board you see.
 - A part's comment is often blank on a board; its designator, footprint and position are there. On a sheet, `=Value`-style comments are filled in from the part's parameters.
 - Libraries (`.SchLib`, `.PcbLib`, `.IntLib`) and project files (`.PrjPcb`) aren't drawn.
