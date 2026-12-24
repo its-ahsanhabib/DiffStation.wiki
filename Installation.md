@@ -1,6 +1,6 @@
 # Installation
 
-Download DiffStation from the [latest release](https://github.com/its-ahsanhabib/DiffStation/releases/latest). Pick the file for your system:
+Download DiffStation from the [latest release](https://github.com/DiffStation/DiffStation/releases/latest). Pick the file for your system:
 
 | System | File | Updates itself |
 |---|---|---|

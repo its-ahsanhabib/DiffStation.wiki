@@ -8,6 +8,8 @@ Tokens are stored encrypted by your system: Windows DPAPI, the macOS Keychain, o
 
 Click **Sign in to GitHub** in the toolbar. DiffStation shows a short code. Enter it at github.com/login/device and approve. Private repositories then work over HTTPS with no extra setup.
 
+GitHub's approval page names DiffStation's organization as the app's owner, and the place you're signing in from. The token is made for your account and stays on your computer: nobody else, including the app's developers, gets access to your account.
+
 To sign out, use **Settings → Accounts**. That deletes the token from this computer. To revoke it on GitHub as well, go to GitHub → **Settings → Applications → Authorized OAuth Apps → DiffStation → Revoke**.
 
 ## GitHub Enterprise Server

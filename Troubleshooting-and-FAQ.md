@@ -44,6 +44,6 @@ DiffStation was called GitDesk until version 0.2. Its settings are in a separate
 
 ## Reporting a problem
 
-[Open an issue](https://github.com/its-ahsanhabib/DiffStation/issues/new) with what you did, what you expected and what happened. Include the details from **Settings → About DiffStation → Copy details** (version and system).
+[Open an issue](https://github.com/DiffStation/DiffStation/issues/new) with what you did, what you expected and what happened. Include the details from **Settings → About DiffStation → Copy details** (version and system).
 
 Security problems: please report them privately, from the repository's **Security** tab → **Report a vulnerability**, not in a public issue.

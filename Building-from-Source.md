@@ -10,7 +10,7 @@ DiffStation is built with Electron, React and TypeScript. Git runs through [dugi
 ## Run it
 
 ```bash
-git clone https://github.com/its-ahsanhabib/DiffStation.git
+git clone https://github.com/DiffStation/DiffStation.git
 cd DiffStation
 npm install        # also downloads Electron and dugite's Git; the terminal's
                    # native module comes ready-built (no compiler needed)
@@ -30,7 +30,7 @@ npm run dist:linux   # on Linux   → dist/*.AppImage
 npm run dist:mac     # on a Mac   → dist/*.dmg and *.zip for that Mac's CPU
 ```
 
-GitHub sign-in needs an OAuth App client ID at build time. See [docs/GITHUB_OAUTH.md](https://github.com/its-ahsanhabib/DiffStation/blob/main/docs/GITHUB_OAUTH.md). Without one, the app works but says that GitHub sign-in isn't set up in this build.
+GitHub sign-in needs an OAuth App client ID at build time. See [docs/GITHUB_OAUTH.md](https://github.com/DiffStation/DiffStation/blob/main/docs/GITHUB_OAUTH.md). Without one, the app works but says that GitHub sign-in isn't set up in this build.
 
 ## Where things are
 
@@ -56,4 +56,4 @@ Issues and pull requests are welcome.
 - Run `npm run typecheck` and `npm run build` before sending a pull request.
 - DiffStation's code and look are its own. Don't copy code, icons, images or text from other Git clients unless their license allows it, and say where anything borrowed comes from.
 
-DiffStation is licensed under the [GNU GPL, version 3 or later](https://github.com/its-ahsanhabib/DiffStation/blob/main/LICENSE).
+DiffStation is licensed under the [GNU GPL, version 3 or later](https://github.com/DiffStation/DiffStation/blob/main/LICENSE).

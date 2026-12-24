@@ -28,4 +28,4 @@ DiffStation brings its own Git, so you don't need Git installed.
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 - [Building from source](Building-from-Source) and contributing
 
-Found a bug? [Open an issue](https://github.com/its-ahsanhabib/DiffStation/issues/new). Found a security problem? Report it privately: see [SECURITY.md](https://github.com/its-ahsanhabib/DiffStation/blob/main/SECURITY.md).
+Found a bug? [Open an issue](https://github.com/DiffStation/DiffStation/issues/new). Found a security problem? Report it privately: see [SECURITY.md](https://github.com/DiffStation/DiffStation/blob/main/SECURITY.md).
