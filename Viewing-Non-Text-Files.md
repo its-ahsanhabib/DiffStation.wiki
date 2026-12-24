@@ -32,7 +32,7 @@ Nothing in a diagram can run or load anything. Shapes from draw.io's extra libra
 
 ## KiCad schematics and boards
 
-`.kicad_sch` and `.kicad_pcb` are drawn by **your own KiCad** (version 7 or later), which DiffStation finds automatically. If KiCad isn't installed, it says so.
+`.kicad_sch` and `.kicad_pcb` are drawn by DiffStation itself, with the reader and painters of [KiCanvas](https://github.com/theacodes/kicanvas), so **KiCad doesn't need to be installed**. Files from KiCad 6 and later are drawn; older KiCad files (`.sch`, `.kicad_pcb` from KiCad 5) show as text.
 
 Boards show one picture per layer. Switch layers on and off, and see which layers changed (**Changed** shows only those). A schematic is drawn from that one file, so a sub-sheet of a hierarchy may show references as `R?`.
 

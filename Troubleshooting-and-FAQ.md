@@ -20,9 +20,9 @@ Your system has no secure storage for tokens, so DiffStation keeps them in memor
 
 Some graphics drivers have trouble with GPU drawing. Turn off **Settings → Appearance → Drawing → Use the graphics card (GPU acceleration)** and restart DiffStation. It then draws everything on the CPU, which is slower but reliable.
 
-## A KiCad file shows as text, or says KiCad isn't installed
+## A KiCad file shows as text, or isn't drawn
 
-KiCad files are drawn by your own KiCad, version 7 or later. Install KiCad from [kicad.org](https://www.kicad.org/); DiffStation finds it automatically, including Flatpak installs on Linux.
+DiffStation draws KiCad 6 files and later by itself; KiCad doesn't need to be installed. A KiCad 5 file (`.sch`, or a `.kicad_pcb` saved by KiCad 5) can't be drawn: open it in a newer KiCad and save it to update it. If a newer file is drawn with something missing, [open an issue](https://github.com/DiffStation/DiffStation/issues/new) with the file, if you can share it.
 
 ## A file says "Stored with Git LFS"
 
