@@ -16,7 +16,7 @@ DiffStation splits conflicts finer than Git does. Lines only one side changed ar
 
 Binary files, and files one side deleted, are resolved by picking a side. You see both versions first:
 
-- images, PDFs, drawings, diagrams, and KiCad and EasyEDA files as pictures;
+- images, PDFs, drawings, diagrams, and KiCad, EasyEDA and Altium files as pictures;
 - for a deleted file, what the other side changed;
 - for other files, each version's size.
 

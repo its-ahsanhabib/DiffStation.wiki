@@ -2,7 +2,7 @@
 
 DiffStation is a free, open-source desktop Git client for **Windows, macOS and Linux**. It's simple for everyday work, with the power features of a full Git GUI: a commit graph, line-level staging, a 3-way merge editor and interactive rebase.
 
-It also shows what changed in files that aren't text, before and after, side by side: images, PDFs, DXF drawings, draw.io diagrams, and KiCad and EasyEDA schematics and boards.
+It also shows what changed in files that aren't text, before and after, side by side: images, PDFs, DXF drawings, draw.io diagrams, and KiCad, EasyEDA and Altium schematics and boards.
 
 DiffStation brings its own Git, so you don't need Git installed.
 
@@ -19,7 +19,7 @@ DiffStation brings its own Git, so you don't need Git installed.
 - [Remotes](Remotes): several remotes, forks, fetch, pull and push
 - [Resolving conflicts](Resolving-Conflicts): the 3-way merge editor
 - [Pull requests and issues](Pull-Requests-and-Issues)
-- [Viewing non-text files](Viewing-Non-Text-Files): images, PDFs, DXF, draw.io, KiCad, EasyEDA
+- [Viewing non-text files](Viewing-Non-Text-Files): images, PDFs, DXF, draw.io, KiCad, EasyEDA, Altium
 - [Patches and changelogs](Patches-and-Changelogs)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 

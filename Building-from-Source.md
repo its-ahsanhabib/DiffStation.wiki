@@ -37,7 +37,7 @@ GitHub sign-in needs an OAuth App client ID at build time. See [docs/GITHUB_OAUT
 | Folder | What |
 |---|---|
 | `src/shared/api.ts` | The typed contract between the UI and the main process |
-| `src/main/` | Electron main process: Git (`git/`), hosts (`hosting/`, `github/`), KiCad and EasyEDA drawing, the terminal |
+| `src/main/` | Electron main process: Git (`git/`), hosts (`hosting/`, `github/`), KiCad, EasyEDA and Altium drawing, the terminal |
 | `src/preload/` | Exposes the API to the UI (context isolation and sandbox) |
 | `src/renderer/` | The React UI |
 | `src/web/server.ts` | The browser preview: the same main-process code behind a local server |

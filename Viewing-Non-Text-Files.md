@@ -1,6 +1,6 @@
 # Viewing non-text files
 
-Instead of "Binary files differ", DiffStation shows the version before and after a change of these files. It works in Changes, History, Files, Compare and Stashes, and when [resolving conflicts](Resolving-Conflicts). For files that are also text (SVG, DXF, draw.io, KiCad, EasyEDA), the text diff is one click away: **Text**.
+Instead of "Binary files differ", DiffStation shows the version before and after a change of these files. It works in Changes, History, Files, Compare and Stashes, and when [resolving conflicts](Resolving-Conflicts). For files that are also text (SVG, DXF, draw.io, KiCad, EasyEDA, ASCII Altium files), the text diff is one click away: **Text**.
 
 Common controls:
 
@@ -51,3 +51,20 @@ You get the same comparison as for KiCad, plus:
 A sheet or board from an **unpacked Pro project** (with `project.json`, `SYMBOL/` and `FOOTPRINT/` beside it) is drawn with its parts' symbols and footprints, read from the project as it was in the same commit.
 
 Pro keeps poured copper outside the board's file, so a pour is drawn as a dashed outline. Images and 3D models are left out.
+
+## Altium schematics and boards
+
+DiffStation draws Altium schematic sheets (`.SchDoc`) and boards (`.PcbDoc`) itself, so Altium Designer isn't needed. Both ASCII and binary files work. They are read with [altiumts](https://github.com/tscircuit/altiumts), an open-source (MIT) library.
+
+You get the same comparison as for EasyEDA files:
+
+- **Side by side**, **Swipe** and **Overlay** (red: only before, green: only after);
+- on a board, one switch per layer, with the board's own layer names (Top Layer, Top Overlay, Mechanical 13…). Copper, silkscreen and the board outline are shown at first; **All** shows the rest;
+- a list of **parts** that were added, removed, changed (comment, footprint) or moved. Pick one to zoom to it.
+
+Good to know:
+
+- altiumts is young, so an unusual board can come out with something missing. The text diff of an ASCII file is still one click away.
+- The frame is the board outline stored in the file. Some boards store an outline much larger than the board you see.
+- A part's comment is often blank on a board; its designator, footprint and position are there. On a sheet, `=Value`-style comments are filled in from the part's parameters.
+- Libraries (`.SchLib`, `.PcbLib`, `.IntLib`) and project files (`.PrjPcb`) aren't drawn.
